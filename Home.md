@@ -9,7 +9,7 @@
 * [ ] stock_operating_unit https://github.com/OCA/operating-unit/pull/231
 
 ## https://github.com/OCA/account-financial-tools/tree/12.0
-* [ ] account_check_deposit
+* [ ] account_check_deposit https://github.com/OCA/account-financial-tools/pull/953
 * [ ] account_payment_intransit
 * [ ] account_payment_intransit_reversal
 * [ ] account_payment_intransit_deduction
