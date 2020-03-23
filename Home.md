@@ -52,4 +52,4 @@
 * [ ] stock_financial_risk
 
 ## https://github.com/OCA/manufacture
-* [ ] mrp_multi_level_estimate
+* [ ] mrp_multi_level_estimate https://github.com/OCA/manufacture/pull/487
