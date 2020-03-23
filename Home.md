@@ -32,7 +32,7 @@
 
 ## https://github.com/OCA/sale-workflow
 * [ ] sale_invoice_plan https://github.com/OCA/sale-workflow/pull/947 @kittiu
-* [ ] sale_isolated_quotation
+* [ ] sale_isolated_quotation https://github.com/OCA/sale-workflow/pull/1099
 
 ## https://github.com/OCA/purchase-workflow
 * [ ] purchase_deposit https://github.com/OCA/purchase-workflow/pull/861
