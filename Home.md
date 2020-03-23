@@ -19,7 +19,7 @@
 * [ ] account_fiscal_year_closing https://github.com/OCA/account-closing/pull/129
 
 ## https://github.com/OCA/hr-expense
-* [ ] hr_expense_advance_clearing https://github.com/OCA/hr-expense/pull/7
+* [ ] hr_expense_advance_clearing https://github.com/OCA/hr-expense/pull/7 @kittiu
 * [ ] hr_expense_petty_cash https://github.com/OCA/hr-expense/pull/6
 * [ ] hr_expense_tier_validation https://github.com/OCA/hr-expense/pull/5
 * [ ] hr_expense_sequence https://github.com/OCA/hr-expense/pull/4
