@@ -31,7 +31,7 @@
 * [ ] auto_backup
 
 ## https://github.com/OCA/sale-workflow
-* [ ] sale_invoice_plan https://github.com/OCA/sale-workflow/pull/947
+* [ ] sale_invoice_plan https://github.com/OCA/sale-workflow/pull/947 @kittiu
 * [ ] sale_isolated_quotation
 
 ## https://github.com/OCA/purchase-workflow
