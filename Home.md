@@ -24,3 +24,27 @@
 * [ ] hr_expense_sequence 
 * [ ] hr_expense_cancel 
 * [ ] hr_expense_invoice 
+* [ ] hr_expense_payment_difference https://github.com/OCA/hr/pull/635 (v12 to v13)
+
+## https://github.com/OCA/server-tools
+* [ ] excel_import_export (also move latest fixed from v12 to v13 too)
+* [ ] auto_backup
+
+## https://github.com/OCA/sale-workflow
+* [ ] sale_invoice_plan https://github.com/OCA/sale-workflow/pull/947
+* [ ] sale_isolated_quotation
+
+## https://github.com/OCA/purchase-workflow
+* [ ] purchase_invoice_plan https://github.com/OCA/purchase-workflow/pull/831
+
+## https://github.com/OCA/stock-logistics-reporting
+* [ ] stock_card_report https://github.com/OCA/stock-logistics-reporting/pull/97
+
+## https://github.com/OCA/credit-control
+* [ ] account_credit_control
+* [ ] account_financial_risk
+* [ ] sale_financial_risk
+* [ ] stock_financial_risk
+
+## https://github.com/OCA/manufacture
+* [ ] mrp_multi_level_estimate
