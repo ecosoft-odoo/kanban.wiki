@@ -18,12 +18,12 @@
 * [ ] account_fiscal_year_closing https://github.com/OCA/account-closing/pull/129
 
 ## https://github.com/OCA/hr-expense
-* [ ] hr_expense_advance_clearing 
-* [ ] hr_expense_petty_cash 
-* [ ] hr_expense_tier_validation 
-* [ ] hr_expense_sequence 
-* [ ] hr_expense_cancel 
-* [ ] hr_expense_invoice 
+* [ ] hr_expense_advance_clearing https://github.com/OCA/hr-expense/pull/7
+* [ ] hr_expense_petty_cash https://github.com/OCA/hr-expense/pull/6
+* [ ] hr_expense_tier_validation https://github.com/OCA/hr-expense/pull/5
+* [ ] hr_expense_sequence https://github.com/OCA/hr-expense/pull/4
+* [ ] hr_expense_cancel https://github.com/OCA/hr-expense/pull/3
+* [ ] hr_expense_invoice https://github.com/OCA/hr-expense/pull/2
 * [ ] hr_expense_payment_difference https://github.com/OCA/hr/pull/635 (v12 to v13)
 
 ## https://github.com/OCA/server-tools
