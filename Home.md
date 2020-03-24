@@ -29,7 +29,7 @@
 
 ## https://github.com/OCA/server-tools
 * [ ] excel_import_export (also move latest fixed from v12 to v13 too)
-* [ ] auto_backup
+* [ ] auto_backup https://github.com/OCA/server-tools/pull/1697
 
 ## https://github.com/OCA/sale-workflow
 * [ ] sale_invoice_plan https://github.com/OCA/sale-workflow/pull/947 @kittiu
@@ -46,10 +46,10 @@
 * [ ] stock_card_report https://github.com/OCA/stock-logistics-reporting/pull/97
 
 ## https://github.com/OCA/credit-control
-* [ ] account_credit_control
-* [ ] account_financial_risk
-* [ ] sale_financial_risk
-* [ ] stock_financial_risk
+* [ ] account_credit_control https://github.com/OCA/credit-control/pull/54
+* [ ] account_financial_risk https://github.com/OCA/credit-control/pull/52
+* [ ] sale_financial_risk https://github.com/OCA/credit-control/pull/51
+* [ ] stock_financial_risk https://github.com/OCA/credit-control/pull/53
 
 ## https://github.com/OCA/manufacture
 * [ ] mrp_multi_level_estimate https://github.com/OCA/manufacture/pull/487
