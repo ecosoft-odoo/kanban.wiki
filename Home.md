@@ -43,7 +43,7 @@
 * [ ] purchase_invoice_plan https://github.com/OCA/purchase-workflow/pull/831
 
 ## https://github.com/OCA/stock-logistics-reporting
-* [ ] stock_card_report https://github.com/OCA/stock-logistics-reporting/pull/97
+* [x] stock_card_report https://github.com/OCA/stock-logistics-reporting/pull/97
 
 ## https://github.com/OCA/credit-control
 * [ ] account_credit_control https://github.com/OCA/credit-control/pull/54
