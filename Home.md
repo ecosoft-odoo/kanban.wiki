@@ -36,10 +36,8 @@
 * [ ] sale_isolated_quotation https://github.com/OCA/sale-workflow/pull/1099 @newtratip
 
 ## https://github.com/OCA/purchase-workflow
-* [ ] purchase_deposit https://github.com/OCA/purchase-workflow/pull/861
+* [x] purchase_deposit https://github.com/OCA/purchase-workflow/pull/861
 * [ ] purchase_work_acceptance https://github.com/OCA/purchase-workflow/pull/875
-
-## https://github.com/OCA/purchase-workflow
 * [ ] purchase_invoice_plan https://github.com/OCA/purchase-workflow/pull/831
 
 ## https://github.com/OCA/stock-logistics-reporting
