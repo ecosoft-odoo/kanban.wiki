@@ -28,7 +28,7 @@
 * [ ] hr_expense_payment_difference https://github.com/OCA/hr-expense/pull/8
 
 ## https://github.com/OCA/server-tools
-* [ ] excel_import_export https://github.com/OCA/server-tools/pull/1684
+* [ ] excel_import_export https://github.com/OCA/server-tools/pull/1684 @kittiu
 * [ ] auto_backup https://github.com/OCA/server-tools/pull/1697
 
 ## https://github.com/OCA/sale-workflow
