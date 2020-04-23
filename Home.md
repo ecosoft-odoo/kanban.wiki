@@ -24,7 +24,7 @@
 * [x] hr_expense_tier_validation https://github.com/OCA/hr-expense/pull/5
 * [ ] hr_expense_sequence https://github.com/OCA/hr-expense/pull/4
 * [ ] hr_expense_cancel https://github.com/OCA/hr-expense/pull/3
-* [ ] hr_expense_invoice https://github.com/OCA/hr-expense/pull/2
+* [x] hr_expense_invoice https://github.com/OCA/hr-expense/pull/2
 * [ ] hr_expense_payment_difference https://github.com/OCA/hr-expense/pull/8
 
 ## https://github.com/OCA/server-tools
