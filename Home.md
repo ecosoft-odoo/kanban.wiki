@@ -1,15 +1,15 @@
 # OCA Priority Modules, to V13
 
 ## https://github.com/OCA/operating-unit
-* [ ] account_operating_unit https://github.com/OCA/operating-unit/pull/229
+* [x] account_operating_unit https://github.com/OCA/operating-unit/pull/229
 * [ ] purchase_operating_unit https://github.com/OCA/operating-unit/pull/232
-* [ ] sale_operating_unit https://github.com/OCA/operating-unit/pull/252
+* [x] sale_operating_unit https://github.com/OCA/operating-unit/pull/252
 * [ ] sale_stock_operating_unit https://github.com/OCA/operating-unit/pull/253
 * [ ] stock_account_operating_unit https://github.com/OCA/operating-unit/pull/254
-* [ ] stock_operating_unit https://github.com/OCA/operating-unit/pull/231
+* [x] stock_operating_unit https://github.com/OCA/operating-unit/pull/231
 
 ## https://github.com/OCA/account-financial-tools
-* [ ] account_check_deposit https://github.com/OCA/account-financial-tools/pull/954
+* [x] account_check_deposit https://github.com/OCA/account-financial-tools/pull/954
 * [ ] account_payment_intransit
 * [ ] account_payment_intransit_reversal
 * [ ] account_payment_intransit_deduction
@@ -21,7 +21,7 @@
 ## https://github.com/OCA/hr-expense
 * [ ] hr_expense_advance_clearing https://github.com/OCA/hr-expense/pull/7 @kittiu
 * [ ] hr_expense_petty_cash https://github.com/OCA/hr-expense/pull/6
-* [ ] hr_expense_tier_validation https://github.com/OCA/hr-expense/pull/5
+* [x] hr_expense_tier_validation https://github.com/OCA/hr-expense/pull/5
 * [ ] hr_expense_sequence https://github.com/OCA/hr-expense/pull/4
 * [ ] hr_expense_cancel https://github.com/OCA/hr-expense/pull/3
 * [ ] hr_expense_invoice https://github.com/OCA/hr-expense/pull/2
