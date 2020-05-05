@@ -13,7 +13,7 @@
 * [ ] account_payment_intransit
 * [ ] account_payment_intransit_reversal
 * [ ] account_payment_intransit_deduction
-* [ ] account_document_reversal
+* [ ] account_document_reversal https://github.com/OCA/account-financial-tools/pull/959
 
 ## https://github.com/OCA/account-closing
 * [ ] account_fiscal_year_closing https://github.com/OCA/account-closing/pull/129
